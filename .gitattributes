@@ -1,0 +1,256 @@
+# ==================================
+# NLP SQL Application - Git Attributes
+# ==================================
+# This file defines attributes for pathnames to ensure
+# consistent behavior across different platforms and Git operations
+
+# ==================================
+# Auto Detection
+# ==================================
+# Let Git auto-detect text files and perform LF normalization
+* text=auto
+
+# ==================================
+# Source Code Files - Enforce LF
+# ==================================
+# JavaScript/TypeScript
+*.js text eol=lf
+*.jsx text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.mjs text eol=lf
+*.cjs text eol=lf
+
+# JSON files
+*.json text eol=lf
+*.jsonc text eol=lf
+
+# CSS/SCSS/SASS
+*.css text eol=lf
+*.scss text eol=lf
+*.sass text eol=lf
+*.less text eol=lf
+
+# HTML/XML
+*.html text eol=lf
+*.htm text eol=lf
+*.xml text eol=lf
+*.svg text eol=lf
+
+# Markdown and Documentation
+*.md text eol=lf
+*.markdown text eol=lf
+*.mdx text eol=lf
+*.txt text eol=lf
+*.rtf text eol=lf
+
+# ==================================
+# Configuration Files - Enforce LF
+# ==================================
+# Package managers
+package.json text eol=lf
+package-lock.json text eol=lf linguist-generated
+yarn.lock text eol=lf linguist-generated
+pnpm-lock.yaml text eol=lf linguist-generated
+.npmrc text eol=lf
+.yarnrc text eol=lf
+.nvmrc text eol=lf
+
+# TypeScript configuration
+tsconfig.json text eol=lf
+tsconfig.*.json text eol=lf
+*.tsbuildinfo binary
+
+# Build tools
+webpack.config.js text eol=lf
+vite.config.js text eol=lf
+vite.config.ts text eol=lf
+rollup.config.js text eol=lf
+*.config.js text eol=lf
+*.config.ts text eol=lf
+
+# Linting and formatting
+.eslintrc text eol=lf
+.eslintrc.* text eol=lf
+.prettierrc text eol=lf
+.prettierrc.* text eol=lf
+.editorconfig text eol=lf
+.stylelintrc text eol=lf
+.stylelintrc.* text eol=lf
+
+# Environment files
+.env text eol=lf
+.env.* text eol=lf
+.envrc text eol=lf
+
+# ==================================
+# Infrastructure and Deployment
+# ==================================
+# Docker
+Dockerfile text eol=lf
+docker-compose.yml text eol=lf
+docker-compose.yaml text eol=lf
+*.dockerfile text eol=lf
+.dockerignore text eol=lf
+
+# Kubernetes
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Nginx
+nginx.conf text eol=lf
+*.conf text eol=lf
+
+# Shell scripts (enforce LF for cross-platform compatibility)
+*.sh text eol=lf
+*.bash text eol=lf
+*.zsh text eol=lf
+*.fish text eol=lf
+
+# Batch files (Windows - enforce CRLF)
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# PowerShell
+*.ps1 text eol=lf
+*.psm1 text eol=lf
+*.psd1 text eol=lf
+
+# ==================================
+# Database and Data Files
+# ==================================
+# SQL files
+*.sql text eol=lf
+
+# Database files (binary)
+*.db binary
+*.sqlite binary
+*.sqlite3 binary
+
+# Data files
+*.csv text eol=lf
+*.tsv text eol=lf
+*.xml text eol=lf
+
+# ==================================
+# Git Configuration
+# ==================================
+.gitignore text eol=lf
+.gitattributes text eol=lf
+.gitkeep text eol=lf
+.gitmodules text eol=lf
+
+# ==================================
+# Binary Files
+# ==================================
+# Images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.bmp binary
+*.tiff binary
+*.tif binary
+*.webp binary
+*.svg text eol=lf
+
+# Fonts
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.eot binary
+
+# Audio/Video
+*.mp3 binary
+*.mp4 binary
+*.avi binary
+*.mov binary
+*.wav binary
+*.flv binary
+
+# Archives
+*.zip binary
+*.tar binary
+*.gz binary
+*.bz2 binary
+*.7z binary
+*.rar binary
+
+# Documents
+*.pdf binary
+*.doc binary
+*.docx binary
+*.xls binary
+*.xlsx binary
+*.ppt binary
+*.pptx binary
+
+# ==================================
+# Language-specific Settings
+# ==================================
+# Node.js specific
+node_modules/** linguist-vendored
+
+# Generated files (exclude from language stats)
+dist/** linguist-generated
+build/** linguist-generated
+coverage/** linguist-generated
+*.min.js linguist-generated
+*.min.css linguist-generated
+
+# ==================================
+# LFS (Large File Storage) - if needed
+# ==================================
+# Uncomment and modify as needed for large files
+# *.db filter=lfs diff=lfs merge=lfs -text
+# *.zip filter=lfs diff=lfs merge=lfs -text
+# *.tar.gz filter=lfs diff=lfs merge=lfs -text
+
+# ==================================
+# Diff and Merge Settings
+# ==================================
+# Use custom diff driver for specific files
+# package-lock.json diff=lockfile
+# yarn.lock diff=lockfile
+
+# ==================================
+# Special Cases
+# ==================================
+# Ensure certain files are always treated as text
+LICENSE text eol=lf
+README text eol=lf
+CHANGELOG text eol=lf
+CONTRIBUTING text eol=lf
+AUTHORS text eol=lf
+COPYING text eol=lf
+
+# Makefile (tabs are significant)
+Makefile text eol=lf
+makefile text eol=lf
+*.mk text eol=lf
+
+# YAML files (indentation is significant)
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# ==================================
+# Security and Sensitive Files
+# ==================================
+# Ensure sensitive files are handled properly
+*.key binary
+*.pem binary
+*.p12 binary
+*.pfx binary
+*.crt binary
+*.csr binary
+
+# ==================================
+# IDE and Editor Files
+# ==================================
+# VS Code
+.vscode/** text eol=lf
+
+# JetBrains
+.idea/** text eol=lf
